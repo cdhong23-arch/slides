@@ -1,0 +1,642 @@
+{
+  "schema_version": 1,
+  "source_catalogue_date": "2026-11-29",
+  "scope": "Weekly teaching attachments (lectures, tutorials, practicals and reading); recordings and administrative assessment documents excluded.",
+  "notes": [
+    "This is a source checklist, not a claim that all 70 attachments have been downloaded or uploaded.",
+    "Repository presence is based on exact filenames only. Content identity and latest Canvas version have not been verified.",
+    "FON-Autonomic-2026.pptx was downloaded and validated on the Mac in the previous turn (5712588 bytes, 35 slides) but is not yet archived in this repository."
+  ],
+  "items": [
+    {
+      "tag": "DRS",
+      "week": 3,
+      "canvas_item_id": 5203599,
+      "source_name": "DRS-Intro lecture.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5203599",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 3,
+      "canvas_item_id": 5203368,
+      "source_name": "DRS- Gross anatomy of the digestive system - Student.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5203368",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 3,
+      "canvas_item_id": 5206612,
+      "source_name": "Lecture notes-Anatomy of the Digestive System.docx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5206612",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 3,
+      "canvas_item_id": 5215384,
+      "source_name": "20260918 Mouth and Oesophagus Lecture Glossary by SL.docx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5215384",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 3,
+      "canvas_item_id": 5215386,
+      "source_name": "20260918 Function of the mouth, oesophagus and associated diseases SL - student ver..pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5215386",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 4,
+      "canvas_item_id": 5221796,
+      "source_name": "Student version_ Stomach_HUST (Saha)26_27.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5221796",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 4,
+      "canvas_item_id": 5226999,
+      "source_name": "Stomach Vevox Answers_26.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5226999",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 4,
+      "canvas_item_id": 5222716,
+      "source_name": "SGT1 GORD_Questions_2026.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5222716",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 4,
+      "canvas_item_id": 5239465,
+      "source_name": "Gastric motility +SGT answers (Saha).pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5239465",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 5,
+      "canvas_item_id": 5241723,
+      "source_name": "HUST_StudentV_ Pancreatic secretion + Intestinal motility.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5241723",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 5,
+      "canvas_item_id": 5245390,
+      "source_name": "Pancreatic secretion + Intestinal motility _Vevox(Questions).pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5245390",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 7,
+      "canvas_item_id": 5258794,
+      "source_name": "DRS-Liver cell biology & function - Student.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5258794",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 8,
+      "canvas_item_id": 5262637,
+      "source_name": "DRS-T-Jaundice - Student.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5262637",
+      "archive_path": "DRS/[DRS] DRS-T-Jaundice - Student.pptx",
+      "archive_status": "same_filename_present_version_unverified"
+    },
+    {
+      "tag": "DRS",
+      "week": 8,
+      "canvas_item_id": 5262640,
+      "source_name": "DRS-T-Liver Function Questions.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5262640",
+      "archive_path": "DRS/[DRS] DRS-T-Liver Function Questions.pdf",
+      "archive_status": "same_filename_present_version_unverified"
+    },
+    {
+      "tag": "DRS",
+      "week": 8,
+      "canvas_item_id": 5262775,
+      "source_name": "DRS-T-Liver Function Q&A.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5262775",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 9,
+      "canvas_item_id": 5266513,
+      "source_name": "20261026 Absorption of ions, water and glucose (Absorptive + post absorptive) by SL - student ver..pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5266513",
+      "archive_path": "DRS/[DRS] 20261026 Absorption of ions, water and glucose (Absorptive + post absorptive) by SL - student ver..pptx",
+      "archive_status": "same_filename_present_version_unverified"
+    },
+    {
+      "tag": "DRS",
+      "week": 9,
+      "canvas_item_id": 5266850,
+      "source_name": "20261026 Absorption of water, ions and glucose - Lecture Summary by SL.docx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5266850",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 9,
+      "canvas_item_id": 5268417,
+      "source_name": "DRS-Digestion&Absorption of nutrients 1 - Student Version.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5268417",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 9,
+      "canvas_item_id": 5268837,
+      "source_name": "DRS-Digestion and Absorption Q.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5268837",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 9,
+      "canvas_item_id": 5268838,
+      "source_name": "DRS-Digestion and Absorption Q&A.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5268838",
+      "archive_path": "DRS/[DRS] DRS-Digestion and Absorption Q&A.pptx",
+      "archive_status": "same_filename_present_version_unverified"
+    },
+    {
+      "tag": "DRS",
+      "week": 10,
+      "canvas_item_id": 5275242,
+      "source_name": "DRS-Digestion&Absorption of nutrients 2 - Student Version.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5275242",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 10,
+      "canvas_item_id": 5275274,
+      "source_name": "DRS-Digestion&Absorption of nutrients Q.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5275274",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 10,
+      "canvas_item_id": 5275275,
+      "source_name": "DRS-Digestion&Absorption of nutrients QA.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5275275",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 10,
+      "canvas_item_id": 5276822,
+      "source_name": "Inflammation-Microbiome-Rundell.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5276822",
+      "archive_path": "DRS/[DRS] Inflammation-Microbiome-Rundell.pptx",
+      "archive_status": "same_filename_present_version_unverified"
+    },
+    {
+      "tag": "DRS",
+      "week": 10,
+      "canvas_item_id": 5276823,
+      "source_name": "Cell2016_Fiber_practicereading.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5276823",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 12,
+      "canvas_item_id": 5280527,
+      "source_name": "SGT: Questions on a small case: Pancreatitis_students_26.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5280527",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 12,
+      "canvas_item_id": 5280528,
+      "source_name": "SGT: Questions on a small case : Iron deficiency_students _26.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5280528",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 12,
+      "canvas_item_id": 5288346,
+      "source_name": "Pancratitis & IDA HUST_Ans.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5288346",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 12,
+      "canvas_item_id": 5285563,
+      "source_name": "DRS_UrinarySystem-Anatomy.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5285563",
+      "archive_path": "DRS/[DRS] DRS_UrinarySystem-Anatomy.pptx",
+      "archive_status": "same_filename_present_version_unverified"
+    },
+    {
+      "tag": "DRS",
+      "week": 12,
+      "canvas_item_id": 5285565,
+      "source_name": "PracticeReading_Review_Obstruction.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5285565",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 12,
+      "canvas_item_id": 5288360,
+      "source_name": "DRS_UrinarySystem-Anatomy-updated.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5288360",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 13,
+      "canvas_item_id": 5291227,
+      "source_name": "UrinaryHistologyTutorial.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5291227",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "DRS",
+      "week": 14,
+      "canvas_item_id": 5294060,
+      "source_name": "Lecture GFR + RBF (StudentV_) 2026.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79544/modules/items/5294060",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 3,
+      "canvas_item_id": 5204775,
+      "source_name": "20260914 FON introduction SL - student ver..pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5204775",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 3,
+      "canvas_item_id": 5204582,
+      "source_name": "Lecture 1 - Neurons, Synapses and the Role of Neurotransmitters - student copy",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5204582",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 3,
+      "canvas_item_id": 5205111,
+      "source_name": "Lecture 1 - Neurons, Synapses and the Role of Neurotransmitters - With Answers",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5205111",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 3,
+      "canvas_item_id": 5209372,
+      "source_name": "Lecture 2: Student version_HUST Membrane potential & Cellular excitability_APot.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5209372",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 4,
+      "canvas_item_id": 5222719,
+      "source_name": "SGT1_Memb pot & Action Pot _2026 Questions.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5222719",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 4,
+      "canvas_item_id": 5238802,
+      "source_name": "SGT answers - Membrane pot + Action potential.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5238802",
+      "archive_path": "FoN/[FoN] SGT answers - Membrane pot + Action potential.pdf",
+      "archive_status": "same_filename_present_version_unverified"
+    },
+    {
+      "tag": "FoN",
+      "week": 5,
+      "canvas_item_id": 5243034,
+      "source_name": "HUST Neuromuscular junction_ Student version 25_26.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5243034",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 5,
+      "canvas_item_id": 5245388,
+      "source_name": "HUST NMJ_Answers_25_26 (Saha).pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5245388",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 5,
+      "canvas_item_id": 5243037,
+      "source_name": "HUST_Prereading material_SIM muscle Practcial_2026.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5243037",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 5,
+      "canvas_item_id": 5243040,
+      "source_name": "HUST_Sim Muscle exercise sheet for Practical(2026).docx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5243040",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 6,
+      "canvas_item_id": 5252994,
+      "source_name": "L05 Synaptic signaling_Rundell-2026-FinalV2.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5252994",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 6,
+      "canvas_item_id": 5252995,
+      "source_name": "Optional-ReadingPractice.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5252995",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 6,
+      "canvas_item_id": 5264993,
+      "source_name": "ReadingPractice_PLOS.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5264993",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 7,
+      "canvas_item_id": 5238807,
+      "source_name": "FoN-Glia form and function - Student V.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5238807",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 7,
+      "canvas_item_id": 5238810,
+      "source_name": "FON-Glia form and fuction-Q&A.docx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5238810",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 7,
+      "canvas_item_id": 5256848,
+      "source_name": "FON Tutorial-Neuronal Circuits - STUDENT.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5256848",
+      "archive_path": "FoN/[FoN] FON Tutorial-Neuronal Circuits - STUDENT.pptx",
+      "archive_status": "same_filename_present_version_unverified"
+    },
+    {
+      "tag": "FoN",
+      "week": 7,
+      "canvas_item_id": 5238811,
+      "source_name": "FON Tutorial-Neuronal Circuits.docx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5238811",
+      "archive_path": "FoN/[FoN] FON Tutorial-Neuronal Circuits.docx",
+      "archive_status": "same_filename_present_version_unverified"
+    },
+    {
+      "tag": "FoN",
+      "week": 7,
+      "canvas_item_id": 5238812,
+      "source_name": "FON Tutorial-Neuronal Circuits-Q&A.docx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5238812",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 8,
+      "canvas_item_id": 5260377,
+      "source_name": "20261019 FON Lec7 Nerve and Muscle Degeneration Reinnervation SL - student ver..pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5260377",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 8,
+      "canvas_item_id": 5260380,
+      "source_name": "20261019 FON Lec 7 Nerve and Muscle Degeneration Reinnervation key terms.docx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5260380",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 8,
+      "canvas_item_id": 5261166,
+      "source_name": "20261021 FoN PAD1 Date interpretation and assessments by SL - student ver..pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5261166",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 9,
+      "canvas_item_id": 5267678,
+      "source_name": "20261028 FON SGT03 Nerve Function and Dysfunction by SL - student ver..pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5267678",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 9,
+      "canvas_item_id": 5267679,
+      "source_name": "20261028 FON SGT 03 Pathophysiology of peripheral nerve injury a brief review.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5267679",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 10,
+      "canvas_item_id": 5278849,
+      "source_name": "FON-Basic topography of the brain, spinal cord and peripheral nerves.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5278849",
+      "archive_path": "FoN/[FoN] FON-Basic topography of the brain, spinal cord and peripheral nerves.pdf",
+      "archive_status": "empty_file_needs_replacement"
+    },
+    {
+      "tag": "FoN",
+      "week": 10,
+      "canvas_item_id": 5276830,
+      "source_name": "Lecture_Somatosensory1_Student version_26.pdf (Saha)",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5276830",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 10,
+      "canvas_item_id": 5279693,
+      "source_name": "Vevox questions Somatosensory1_HUST.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5279693",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 11,
+      "canvas_item_id": 5280522,
+      "source_name": "Reflex_HUST (Student copy).pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5280522",
+      "archive_path": "FoN/[FoN] Reflex_HUST (Student copy).pdf",
+      "archive_status": "same_filename_present_version_unverified"
+    },
+    {
+      "tag": "FoN",
+      "week": 11,
+      "canvas_item_id": 5285210,
+      "source_name": "Vevox questions_Reflex_HUST.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5285210",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 12,
+      "canvas_item_id": 5285207,
+      "source_name": "FON-sensory systems-Taste and smell - Student.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5285207",
+      "archive_path": "FoN/[FoN] FON-sensory systems-Taste and smell - Student.pptx",
+      "archive_status": "same_filename_present_version_unverified"
+    },
+    {
+      "tag": "FoN",
+      "week": 12,
+      "canvas_item_id": 5285208,
+      "source_name": "HUST_Vision_Student copy_2026.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5285208",
+      "archive_path": "FoN/[FoN] HUST_Vision_Student copy_2026.pdf",
+      "archive_status": "same_filename_present_version_unverified"
+    },
+    {
+      "tag": "FoN",
+      "week": 12,
+      "canvas_item_id": 5288348,
+      "source_name": "Vevox questions (Vision).pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5288348",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 13,
+      "canvas_item_id": 5288399,
+      "source_name": "Sensory systems-Audiotory - student.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5288399",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 13,
+      "canvas_item_id": 5291220,
+      "source_name": "SGT Somatosensory system_26 (Prework).pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5291220",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 13,
+      "canvas_item_id": 5291221,
+      "source_name": "SGT StudentV_ Sensory system_26.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5291221",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 13,
+      "canvas_item_id": 5293444,
+      "source_name": "SGT Sensory system_Case discussionand Vevox Q&A.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5293444",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 14,
+      "canvas_item_id": 5294621,
+      "source_name": "FON-Autonomic-2026.pptx",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5294621",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    },
+    {
+      "tag": "FoN",
+      "week": 14,
+      "canvas_item_id": 5294620,
+      "source_name": "2009-AJP-heart.pdf",
+      "source_url": "https://canvas.bham.ac.uk/courses/79543/modules/items/5294620",
+      "archive_path": null,
+      "archive_status": "not_matched_to_archived_filename"
+    }
+  ]
+}

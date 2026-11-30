@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "organized_at": "2026-11-30",
+  "filename_tag_format": "[FoN] or [DRS]",
+  "files": [
+    {
+      "tag": "FoN",
+      "path": "FoN/[FoN] 20260919 FON Lec7 Nerve and Muscle Degeneration Reinnervation SL - student ver..pptx",
+      "previous_path": "20260919 FON Lec7 Nerve and Muscle Degeneration Reinnervation SL - student ver..pptx",
+      "git_blob_sha": "d79363fbb3951e4a35afccfd2e7fc05d54863eb2",
+      "size_bytes": 25016908,
+      "status": "present"
+    },
+    {
+      "tag": "FoN",
+      "path": "FoN/[FoN] 20261021 FoN PAD1 Date interpretation and assessments by SL - student ver..pdf",
+      "previous_path": "20261021 FoN PAD1 Date interpretation and assessments by SL - student ver..pdf",
+      "git_blob_sha": "a17150c7177ebe79c342f59637b0f4f61e79ace0",
+      "size_bytes": 1643203,
+      "status": "present"
+    },
+    {
+      "tag": "DRS",
+      "path": "DRS/[DRS] 20261026 Absorption of ions, water and glucose (Absorptive + post absorptive) by SL - student ver..pptx",
+      "previous_path": "20261026 Absorption of ions, water and glucose (Absorptive + post absorptive) by SL - student ver..pptx",
+      "git_blob_sha": "348c41de852a996a87bbe3bf47a11b4d1005828c",
+      "size_bytes": 25752478,
+      "status": "present"
+    },
+    {
+      "tag": "DRS",
+      "path": "DRS/[DRS] DRS- Gross anatomy of the digestive system - Copy.pdf",
+      "previous_path": "DRS- Gross anatomy of the digestive system - Copy.pdf",
+      "git_blob_sha": "33be271f0fe843fc9515f920e70a80b93d61f106",
+      "size_bytes": 4896870,
+      "status": "present"
+    },
+    {
+      "tag": "DRS",
+      "path": "DRS/[DRS] DRS-Digestion and Absorption Q&A.pptx",
+      "previous_path": "DRS-Digestion and Absorption Q&A.pptx",
+      "git_blob_sha": "a127cc3c0d7b4584c95390eb1201ba053c8edbec",
+      "size_bytes": 295771,
+      "status": "present"
+    },
+    {
+      "tag": "DRS",
+      "path": "DRS/[DRS] DRS-Digestion&Absorption of nutrients 1 - Student Version.pdf",
+      "previous_path": "DRS-Digestion&Absorption of nutrients 1 - Student Version.pdf",
+      "git_blob_sha": "e1c8b238c86a09d789218e5e3c7ed36caf5ccac6",
+      "size_bytes": 2647785,
+      "status": "present"
+    },
+    {
+      "tag": "DRS",
+      "path": "DRS/[DRS] DRS-Digestion&Absorption of nutrients 2 - Student Version.pdf",
+      "previous_path": "DRS-Digestion&Absorption of nutrients 2 - Student Version.pdf",
+      "git_blob_sha": "53391582a81d5a21dfd9ebbb772ef03ba174fd0d",
+      "size_bytes": 3740703,
+      "status": "present"
+    },
+    {
+      "tag": "DRS",
+      "path": "DRS/[DRS] DRS-Liver cell biology & function - Student.pdf",
+      "previous_path": "DRS-Liver cell biology & function - Student.pdf",
+      "git_blob_sha": "80aad46cf91f2bcdc3d570cbead0a069dfb01e6b",
+      "size_bytes": 4610901,
+      "status": "present"
+    },
+    {
+      "tag": "DRS",
+      "path": "DRS/[DRS] DRS-T-Jaundice - Student.pptx",
+      "previous_path": "DRS-T-Jaundice - Student.pptx",
+      "git_blob_sha": "07a5bcec1f09387c4f2eeb86374d0d67946996f8",
+      "size_bytes": 22255402,
+      "status": "present"
+    },
+    {
+      "tag": "DRS",
+      "path": "DRS/[DRS] DRS-T-Liver Function Questions.pdf",
+      "previous_path": "DRS-T-Liver Function Questions.pdf",
+      "git_blob_sha": "3bf59dc15f6f1b4f76be10fddf9f7bf8145f007a",
+      "size_bytes": 126292,
+      "status": "present"
+    },
+    {
+      "tag": "DRS",
+      "path": "DRS/[DRS] DRS_UrinarySystem-Anatomy.pptx",
+      "previous_path": "DRS_UrinarySystem-Anatomy.pptx",
+      "git_blob_sha": "290a88e876f0f8fde96907cbe2899ca211bca093",
+      "size_bytes": 8382086,
+      "status": "present"
+    },
+    {
+      "tag": "FoN",
+      "path": "FoN/[FoN] FON Tutorial-Neuronal Circuits - STUDENT.pptx",
+      "previous_path": "FON Tutorial-Neuronal Circuits - STUDENT.pptx",
+      "git_blob_sha": "98f34cb7acb6bdcb74e3f6f98caadd163316d430",
+      "size_bytes": 19910725,
+      "status": "present"
+    },
+    {
+      "tag": "FoN",
+      "path": "FoN/[FoN] FON Tutorial-Neuronal Circuits.docx",
+      "previous_path": "FON Tutorial-Neuronal Circuits.docx",
+      "git_blob_sha": "1654826a5d4641fdef122f6bbc378946fc004422",
+      "size_bytes": 80624,
+      "status": "present"
+    },
+    {
+      "tag": "FoN",
+      "path": "FoN/[FoN] FON-Basic topography of the brain, spinal cord and peripheral nerves.pdf",
+      "previous_path": "FON-Basic topography of the brain, spinal cord and peripheral nerves.pdf",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "status": "empty_file_needs_replacement"
+    },
+    {
+      "tag": "FoN",
+      "path": "FoN/[FoN] FON-sensory systems-Taste and smell - Student.pptx",
+      "previous_path": "FON-sensory systems-Taste and smell - Student.pptx",
+      "git_blob_sha": "03727287ea770229026e0aec2721577da9e519a0",
+      "size_bytes": 25199620,
+      "status": "present"
+    },
+    {
+      "tag": "FoN",
+      "path": "FoN/[FoN] FoN-Glia form and function - Student V.pdf",
+      "previous_path": "FoN-Glia form and function - Student V.pdf",
+      "git_blob_sha": "f5194a3e6608899bb53d5d4e991ca2d613a11fe9",
+      "size_bytes": 1995896,
+      "status": "present"
+    },
+    {
+      "tag": "FoN",
+      "path": "FoN/[FoN] FoN_Lec 1_Neurons Synapses and the Role of Neurotransmitter.pdf",
+      "previous_path": "FoN_Lec 1_Neurons Synapses and the Role of Neurotransmitter.pdf",
+      "git_blob_sha": "cbeca02dac14d7a38482a4fbd5c8bf5e1509a34a",
+      "size_bytes": 2629942,
+      "status": "present"
+    },
+    {
+      "tag": "FoN",
+      "path": "FoN/[FoN] FoN_Lec 2_Membrane potential & Cellular excitability.pptx",
+      "previous_path": "FoN_Lec 2_Membrane potential & Cellular excitability.pptx",
+      "git_blob_sha": "4483138c6869dfe8be3566d9eb213bbf174db96e",
+      "size_bytes": 7556407,
+      "status": "present"
+    },
+    {
+      "tag": "DRS",
+      "path": "DRS/[DRS] Function of the mouth, oesophagus and associated diseases.pdf",
+      "previous_path": "Function of the mouth, oesophagus and associated diseases.pdf",
+      "git_blob_sha": "b7633f602005553eb5564442eefdbe38f1a4c4ed",
+      "size_bytes": 2407117,
+      "status": "present"
+    },
+    {
+      "tag": "FoN",
+      "path": "FoN/[FoN] HUST NMJ_ Student version 25_26.pptx",
+      "previous_path": "HUST NMJ_ Student version 25_26.pptx",
+      "git_blob_sha": "05a96e289db76289a455d100718e181348d00b46",
+      "size_bytes": 4216407,
+      "status": "present"
+    },
+    {
+      "tag": "FoN",
+      "path": "FoN/[FoN] HUST_Prereading material_Practcial_2026.pdf",
+      "previous_path": "HUST_Prereading material_Practcial_2026.pdf",
+      "git_blob_sha": "0f68dfc84e0378a20ab359d69eb12258d22d8e49",
+      "size_bytes": 302974,
+      "status": "present"
+    },
+    {
+      "tag": "FoN",
+      "path": "FoN/[FoN] HUST_Vision_Student copy_2026.pdf",
+      "previous_path": "HUST_Vision_Student copy_2026.pdf",
+      "git_blob_sha": "04730db8bd2a77f767e9a2747fc184a0e040eb0f",
+      "size_bytes": 3455049,
+      "status": "present"
+    },
+    {
+      "tag": "DRS",
+      "path": "DRS/[DRS] Inflammation-Microbiome-Rundell.pptx",
+      "previous_path": "Inflammation-Microbiome-Rundell.pptx",
+      "git_blob_sha": "721c1d12109c841a46a02268c77df68f33315147",
+      "size_bytes": 7854386,
+      "status": "present"
+    },
+    {
+      "tag": "DRS",
+      "path": "DRS/[DRS] Lesson6-UrinaryTractTutorial.pptx",
+      "previous_path": "Lesson6-UrinaryTractTutorial.pptx",
+      "git_blob_sha": "08b4e660b2f441c67cd0d68f11f6529f498f863f",
+      "size_bytes": 21754365,
+      "status": "present"
+    },
+    {
+      "tag": "FoN",
+      "path": "FoN/[FoN] Reflex_HUST (Student copy).pdf",
+      "previous_path": "Reflex_HUST (Student copy).pdf",
+      "git_blob_sha": "184b5fd7e245210a49e58e3227dabad0459c5623",
+      "size_bytes": 2140306,
+      "status": "present"
+    },
+    {
+      "tag": "FoN",
+      "path": "FoN/[FoN] SGT answers - Membrane pot + Action potential.pdf",
+      "previous_path": "SGT answers - Membrane pot + Action potential.pdf",
+      "git_blob_sha": "e790324d61ff0c256221485560ee6b75b649669d",
+      "size_bytes": 2040632,
+      "status": "present"
+    },
+    {
+      "tag": "FoN",
+      "path": "FoN/[FoN] Somatosensory1_Student version_26.pdf",
+      "previous_path": "Somatosensory1_Student version_26.pdf",
+      "git_blob_sha": "873332102400253dca77fb683c778391999f1763",
+      "size_bytes": 2279913,
+      "status": "present"
+    }
+  ]
+}
